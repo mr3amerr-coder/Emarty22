@@ -1,0 +1,7 @@
+<resources>
+    <!-- System bar colours are set at runtime by enableEdgeToEdge() so they follow the in-app theme. -->
+    <style name="Theme.Amaraty" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+</resources>
